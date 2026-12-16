@@ -14,7 +14,48 @@
 html {
   font-size: clamp(14px, 1.2vw + 10px, 20px);
 }
+.splash {
+  position: fixed;
+  inset: 0;
+  background: var(--cream);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  animation: splashOut 0.6s ease 3s forwards;
+}
 
+.splash-text {
+  display: flex;
+  color: var(--main);
+  font-weight: bold;
+  font-size: clamp(36px, 10vw, 72px);
+  white-space: nowrap;
+}
+
+.n {
+  animation: popN 0.8s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+.rest {
+  overflow: hidden;
+  max-width: 0;
+  opacity: 0;
+  animation: reveal 1s ease 1.5s forwards;
+}
+
+@keyframes popN {
+  from { transform: scale(0); opacity: 0; }
+  to   { transform: scale(1); opacity: 1; }
+}
+
+@keyframes reveal {
+  to { max-width: 12em; opacity: 1; }
+}
+
+@keyframes splashOut {
+  to { opacity: 0; visibility: hidden; pointer-events: none; }
+}
 body {
   background: #ffffff;
   color: var(--text);

@@ -1,0 +1,47 @@
+.card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+img {
+  width: 40%;
+  max-width: 250px;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.info {
+  flex: 1;
+}
+.price {
+  margin: 6px 0 10px;
+  color: #c0392b;
+  font-weight: bold;
+}
+section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+  gap: 16px;
+  padding: 16px;
+}
+.desc {
+  color: #666;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+.order {
+  display: inline-block;
+  margin-top: 12px;
+  background: #27ae60;
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 50px;
+  font-weight: bold;
+}

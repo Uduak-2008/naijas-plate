@@ -1,3 +1,45 @@
+html {
+  scroll-behavior: smooth;
+}
+
+/* CATEGORY BAR */
+.categories {
+  display: flex;
+  gap: 10px;
+  padding: 12px 16px;
+  overflow-x: auto;
+  position: sticky;
+  top: 0;
+  background: #fff;
+  z-index: 10;
+}
+
+.categories a {
+  flex-shrink: 0;
+  text-decoration: none;
+  color: #2b2b2b;
+  border: 2px solid #c0392b;
+  padding: 8px 18px;
+  border-radius: 50px;
+}
+
+.categories a:hover {
+  background: #c0392b;
+  color: #fff;
+}
+
+/* SECTIONS AND GRID */
+section h2 {
+  color: #c0392b;
+  margin-bottom: 12px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+  gap: 16px;
+}
+
 .card {
   display: flex;
   align-items: center;
@@ -25,10 +67,7 @@ img {
   font-weight: bold;
 }
 section {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
-  gap: 16px;
-  padding: 16px;
+  scroll-margin-top: 70px;
 }
 .desc {
   color: #666;

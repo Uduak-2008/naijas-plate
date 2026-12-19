@@ -122,7 +122,6 @@ nav a:focus {
 
 .hero {
   text-align: center;
-  background: var(--cream);
   padding: clamp(40px, 10vw, 100px);
 }
 .hero .eyebrow {
@@ -164,4 +163,51 @@ nav a:focus {
 .btn.secondary {
   background: transparent;
   color: var(--accent);
+}
+html, body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+/* Promo section container */
+.image {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: clamp(16px, 4vw, 32px);
+}
+
+.file {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;   /* centers images + text nicely on wide screens */
+  align-items: center;
+  gap: 16px;
+  padding: clamp(16px, 3vw, 24px);
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.file img {
+  flex: 1 1 0;          /* both images share the row equally */
+  min-width: 0;         /* allows them to shrink on narrow phones */
+  width: 100%;
+  max-width: 300px;     /* keeps them from getting huge on landscape */
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.file .text {
+  flex: 1 1 100%;
+  text-align: center;        /* centers heading and button below images */
+  min-width: 0;
+}
+
+.page {
+  font-size: clamp(1.1rem, 2.8vw, 1.6rem);
+  line-height: 1.35;
+  margin-bottom: 16px;
+  overflow-wrap: break-word;
 }

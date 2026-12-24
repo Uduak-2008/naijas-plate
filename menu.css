@@ -27,6 +27,10 @@ html {
   background: #c0392b;
   color: #fff;
 }
+.categories a::active {
+  background: #c0392b;
+  color: #fff;
+}
 
 /* SECTIONS AND GRID */
 section h2 {

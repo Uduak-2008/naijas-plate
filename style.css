@@ -213,3 +213,35 @@ html, body {
   color: #ccc;
   font-size: 0.9rem;
 }
+.footer p {
+  line-height: 1.6;
+}
+.socials {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 16px;
+  margin-top: 14px;
+}
+
+.socials a {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  transition: background 0.3s ease, border-color 0.3s ease;
+}
+
+.socials a svg {
+  width: 22px;
+  height: 22px;
+}
+
+.socials a:hover,
+.socials a:focus {
+  background: var(--main);
+  border-color: var(--main);
+}

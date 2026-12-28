@@ -23,15 +23,19 @@ html {
   border-radius: 50px;
 }
 
-.categories a:hover {
-  background: #c0392b;
-  color: #fff;
+@media (hover: hover) {
+  .categories a:hover {
+    background: #c0392b;
+    color: #fff;
+  }
 }
 .categories a.active {
   background: #c0392b;
   color: #fff;
 }
-
+@view-transition {
+  navigation: auto;
+}
 /* SECTIONS AND GRID */
 section h2 {
   color: #c0392b;
